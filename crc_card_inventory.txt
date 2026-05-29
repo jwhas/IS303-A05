@@ -1,0 +1,22 @@
+# CRC Cards: Inventory Tracker
+
+CLASS: Product
+| RESPONSIBILITIES                                       | COLLABORATORS |
+|-------------------------------------------------------------------------
+| Knows its name, price, and stock quantity              |               |
+| Can update its stock quantity when restocked           |               |
+| Can calculate its own total value (price * quantity)   |               |
+| Can display its details as a formatted string          |               |
+
+---
+
+CLASS: Inventory
+| RESPONSIBILITIES                                             | COLLABORATORS |
+|-------------------------------------------------------------------------------
+| Knows the name of the inventory/store                        |               |
+| Tracks the list of products currently in stock               | Product       |
+| Can add a new product to the list                            | Product       |
+| Can search for and restock a specific product                | Product       |
+| Can calculate the total monetary value of all products       | Product       |
+| Can check and list products that have low stock              | Product       |
+| Can display the entire inventory list as a formatted string  | Product       |
